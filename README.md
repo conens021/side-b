@@ -30,7 +30,7 @@ The design combines bold typography, dark backgrounds, red accents and vintage-i
 
 ## Live Website
 
-[Visit SIDE B](https://https://conens021.github.io/side-b/)
+[Visit SIDE B](https://conens021.github.io/side-b/)
 
 ---
 
