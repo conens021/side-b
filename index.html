@@ -18,62 +18,54 @@
 		<link
 			rel="stylesheet"
 			href="./css/style.css" />
-		<title>
-			Side B | Indie Muzički
-			Magazin
-		</title>
+		<title>Side B | Indie Muzički Magazin</title>
 	</head>
 	<body>
-		<header>
+		<header class="main-page-header">
 			<nav>
-				<div class="logo">
+				<a
+					class="logo"
+					href="./index.html">
 					SIDE B
-				</div>
-				<ul>
-					<li>Albums</li>
-					<li>Artists</li>
-					<li>About us</li>
-					<li>Contat Us</li>
+				</a>
+
+				<input
+					type="checkbox"
+					id="menu-toggle" />
+
+				<label
+					for="menu-toggle"
+					class="hamburger">
+					<span></span>
+					<span></span>
+					<span></span>
+				</label>
+
+				<ul class="nav-links">
+					<a href="#latest-albums">
+						<li>Albums</li>
+					</a>
+					<a href="#latest-reviews">
+						<li>Reviews</li>
+					</a>
+					<a href="#about-us">
+						<li>About us</li>
+					</a>
+					<a href="./contact.html">
+						<li>Contat Us</li>
+					</a>
 				</ul>
 			</nav>
 			<div class="hero">
 				<div class="container">
-					<div
-						class="hero-title-container">
-						<p
-							class="hero-subtitle">
-							INDEPENDENT
-							MUSIC
-							MAGAZINE /
-							NOVEMBER
-							2026
-						</p>
-						<h1>
-							SIDE B - THE
-							SOUND OF A
-							GENERATION.
-						</h1>
-						<p>
-							The records,
-							the artists
-							and the
-							noise that
-							changed
-							alternative
-							music
-							forever.
-						</p>
-						<a
-							href="./reviews.html">
-							<button
-								class="btn white large">
-								EXPLORE
-								THE
-								STORIES
-								→
-								<span
-									class="underline-effect">
-								</span>
+					<div class="hero-title-container">
+						<p class="hero-subtitle">INDEPENDENT MUSIC MAGAZINE / NOVEMBER 2026</p>
+						<h1>SIDE B - THE SOUND OF A GENERATION.</h1>
+						<p>The records, the artists and the noise that changed alternative music forever.</p>
+						<a href="#latest-reviews">
+							<button class="btn white large">
+								EXPLORE THE STORIES →
+								<span class="underline-effect"> </span>
 							</button>
 						</a>
 					</div>
@@ -94,53 +86,26 @@
 				<div class="right">
 					<h2>About Us</h2>
 					<p>
-						Lorem Ipsum is
-						simply dummy
-						text of the
-						printing and
-						typesetting
-						industry. Lorem
-						Ipsum has been
-						the industry's
-						standard dummy
-						text ever since
-						1966, when
-						designers at
-						Letraset and
-						James Mosley,
-						the librarian at
-						St Bride
-						Printing Library
-						in London, took
-						a 1914 Cicero
-						translation and
-						scrambled it to
-						make dummy text
-						for Letraset's
-						Body Type
-						sheets. It has
-						survived not
-						only many
-						decades, but
-						also the leap
-						into electronic
-						typesetting,
-						remaining
-						essentially
-						unchanged. It
-						was popularised
-						thanks to these
-						sheets and more
-						recently with
-						desktop
-						publishing
-						software like
-						Aldus PageMaker
-						and Microsoft
-						Word including
-						versions of
-						Lorem Ipsum.
+						SIDE B is an independent music magazine dedicated to the sounds, stories and people that shaped
+						alternative music. From the raw energy of grunge and punk to the experimental edges of indie and
+						alternative rock, we explore the music that refuses to fit inside the mainstream.
 					</p>
+					<p>
+						In our eyes, an album is more than a collection of songs. It's a moment in time, a feeling, an
+						attitude and sometimes a whole generation captured in sound. Through album reviews, artist
+						profiles and stories from music history, we celebrate the records that continue to inspire us.
+					</p>
+					<p>
+						Discovering music is what keeps us going. We revisit forgotten classics, explore influential
+						artists and give new records the attention they deserve. No trends to follow, no charts to
+						chase. Just honest opinions and great records.
+					</p>
+
+					<p>
+						Every record has another story to tell, and we're here to dig a little deeper. Whether it's a
+						legendary release or an overlooked gem, there's always something worth listening to.
+					</p>
+					<p>Because there's always another side to the story.</p>
 				</div>
 			</div>
 		</section>
@@ -148,339 +113,143 @@
 		<section
 			id="latest-reviews"
 			class="latest-reviews">
-			<div
-				class="container section-pd">
+			<div class="container section-pd">
 				<h2>Latest Reviews</h2>
 
-				<article
-					class="reviews-grid">
-					<div
-						class="review-item">
-						<div
-							class="review-item-album-image">
-							<img
-								src="./assets/images/albums/in-utero.webp" />
+				<article class="reviews-grid">
+					<div class="review-item">
+						<div class="review-item-album-image">
+							<img src="./assets/images/albums/in-utero.webp" />
 						</div>
-						<div
-							class="review-item-body">
-							<div
-								class="review-item-heading">
-								<h5>
-									Grunge
-									·
-									1993
-								</h5>
+						<div class="review-item-body">
+							<div class="review-item-heading">
+								<h5>Grunge · 1993</h5>
 
-								<span
-									class="review-item-rating"
-									>9.5/10</span
-								>
+								<span class="review-item-rating">9.5/10</span>
 							</div>
-							<div
-								class="review-item-title">
-								<h4>
-									Nirvana
-								</h4>
-								<h4>
-									In
-									Utero
-								</h4>
+							<div class="review-item-title">
+								<h4>Nirvana</h4>
+								<h4>In Utero</h4>
 							</div>
-							<div
-								class="review-item-description">
+							<div class="review-item-description">
 								<p>
-									Raw,
-									uncomfortable
-									and
-									brutally
-									honest.
-									Nirvana
-									left
-									us
-									with
-									something
-									painfully
+									Raw, uncomfortable and brutally honest. Nirvana left us with something painfully
 									human.
 								</p>
 							</div>
 							<a
 								href="./review-details.html"
 								class="review-item-cta">
-								<button
-									class="btn white medium text">
-									READ
-									REVIEW
-									→
-								</button>
+								<button class="btn white medium text">READ REVIEW →</button>
 							</a>
 						</div>
 					</div>
-					<div
-						class="review-item">
-						<div
-							class="review-item-album-image">
-							<img
-								src="./assets/images/albums/alice_in_chains_dirt.webp" />
+					<div class="review-item">
+						<div class="review-item-album-image">
+							<img src="./assets/images/albums/alice_in_chains_dirt.webp" />
 						</div>
-						<div
-							class="review-item-body">
-							<div
-								class="review-item-heading">
-								<h5>
-									Grunge
-									·
-									1992
-								</h5>
+						<div class="review-item-body">
+							<div class="review-item-heading">
+								<h5>Grunge · 1992</h5>
 
-								<span
-									class="review-item-rating"
-									>10/10</span
-								>
+								<span class="review-item-rating">10/10</span>
 							</div>
-							<div
-								class="review-item-title">
-								<h4>
-									ALICE
-									IN
-									CHAINS
-								</h4>
-								<h4>
-									DIRT
-								</h4>
+							<div class="review-item-title">
+								<h4>ALICE IN CHAINS</h4>
+								<h4>DIRT</h4>
 							</div>
-							<div
-								class="review-item-description">
+							<div class="review-item-description">
 								<p>
-									Heavy
-									riffs,
-									haunting
-									harmonies
-									and
-									an
-									atmosphere
-									that
-									refuses
-									to
-									let
-									go.
-									A
-									dark
+									Heavy riffs, haunting harmonies and an atmosphere that refuses to let go. A dark
 									masterpiece.
 								</p>
 							</div>
 							<a
 								href="./review-details.html"
 								class="review-item-cta">
-								<button
-									class="btn white medium text">
-									READ
-									REVIEW
-									→
-								</button>
+								<button class="btn white medium text">READ REVIEW →</button>
 							</a>
 						</div>
 					</div>
-					<div
-						class="review-item">
-						<div
-							class="review-item-album-image">
-							<img
-								src="./assets/images/albums/QOTSA_songs_for_deaf.webp" />
+					<div class="review-item">
+						<div class="review-item-album-image">
+							<img src="./assets/images/albums/QOTSA_songs_for_deaf.webp" />
 						</div>
-						<div
-							class="review-item-body">
-							<div
-								class="review-item-heading">
-								<h5>
-									STONER
-									ROCK
-									·
-									2002
-								</h5>
+						<div class="review-item-body">
+							<div class="review-item-heading">
+								<h5>STONER ROCK · 2002</h5>
 
-								<span
-									class="review-item-rating"
-									>9/10</span
-								>
+								<span class="review-item-rating">9/10</span>
 							</div>
-							<div
-								class="review-item-title">
-								<h4>
-									QUEENS
-									OF
-									THE
-									STONE
-									AGE
-								</h4>
-								<h4>
-									SONGS
-									FOR
-									THE
-									DEAF
-								</h4>
+							<div class="review-item-title">
+								<h4>QUEENS OF THE STONE AGE</h4>
+								<h4>SONGS FOR THE DEAF</h4>
 							</div>
-							<div
-								class="review-item-description">
+							<div class="review-item-description">
 								<p>
-									A
-									desert
-									road
-									trip
-									powered
-									by
-									monstrous
-									riffs,
-									weird
-									radio
-									transmissions
-									and
-									relentless
-									energy.
+									A desert road trip powered by monstrous riffs, weird radio transmissions and
+									relentless energy.
 								</p>
 							</div>
 							<a
 								href="./review-details.html"
 								class="review-item-cta">
-								<button
-									class="btn white medium text">
-									READ
-									REVIEW
-									→
-								</button>
+								<button class="btn white medium text">READ REVIEW →</button>
 							</a>
 						</div>
 					</div>
-					<div
-						class="review-item">
-						<div
-							class="review-item-album-image">
-							<img
-								src="./assets/images/albums/radiohead_ok_computer.webp" />
+					<div class="review-item">
+						<div class="review-item-album-image">
+							<img src="./assets/images/albums/radiohead_ok_computer.webp" />
 						</div>
-						<div
-							class="review-item-body">
-							<div
-								class="review-item-heading">
-								<h5>
-									ALTERNATIVE
-									ROCK
-									·
-									1997
-								</h5>
+						<div class="review-item-body">
+							<div class="review-item-heading">
+								<h5>ALTERNATIVE ROCK · 1997</h5>
 
-								<span
-									class="review-item-rating"
-									>10/10</span
-								>
+								<span class="review-item-rating">10/10</span>
 							</div>
-							<div
-								class="review-item-title">
-								<h4>
-									RADIOHEAD
-								</h4>
-								<h4>
-									OK
-									COMPUTER
-								</h4>
+							<div class="review-item-title">
+								<h4>RADIOHEAD</h4>
+								<h4>OK COMPUTER</h4>
 							</div>
-							<div
-								class="review-item-description">
+							<div class="review-item-description">
 								<p>
-									A
-									paranoid
-									journey
-									through
-									modern
-									life.
-									Radiohead
-									created
-									a
-									record
-									that
-									somehow
-									sounds
-									more
-									relevant
-									every
-									year.
+									A paranoid journey through modern life. Radiohead created a record that somehow
+									sounds more relevant every year.
 								</p>
 							</div>
 							<a
 								href="./review-details.html"
 								class="review-item-cta">
-								<button
-									class="btn white medium text">
-									READ
-									REVIEW
-									→
-								</button>
+								<button class="btn white medium text">READ REVIEW →</button>
 							</a>
 						</div>
 					</div>
 
-					<div
-						class="review-item">
-						<div
-							class="review-item-album-image">
-							<img
-								src="./assets/images/albums/the_smashing_ pumpkins_siamse_dream.webp" />
+					<div class="review-item">
+						<div class="review-item-album-image">
+							<img src="./assets/images/albums/the_smashing_ pumpkins_siamse_dream.webp" />
 						</div>
-						<div
-							class="review-item-body">
-							<div
-								class="review-item-heading">
-								<h5>
-									ALTERNATIVE
-									ROCK
-									·
-									1993
-								</h5>
+						<div class="review-item-body">
+							<div class="review-item-heading">
+								<h5>ALTERNATIVE ROCK · 1993</h5>
 
-								<span
-									class="review-item-rating"
-									>9/10</span
-								>
+								<span class="review-item-rating">9/10</span>
 							</div>
-							<div
-								class="review-item-title">
-								<h4>
-									THE
-									SMASHING
-									PUMPKINS
-								</h4>
-								<h4>
-									SIAMESE
-									DREAM
-								</h4>
+							<div class="review-item-title">
+								<h4>THE SMASHING PUMPKINS</h4>
+								<h4>SIAMESE DREAM</h4>
 							</div>
-							<div
-								class="review-item-description">
+							<div class="review-item-description">
 								<p>
-									Dreamlike
-									melodies
-									buried
-									beneath
-									layers
-									of
-									distorted
-									guitars.
-									Beautiful
-									chaos
-									from
-									beginning
-									to
-									end.
+									Dreamlike melodies buried beneath layers of distorted guitars. Beautiful chaos from
+									beginning to end.
 								</p>
 							</div>
 							<a
 								href="./review-details.html"
 								class="review-item-cta">
-								<button
-									class="btn white medium text">
-									READ
-									REVIEW
-									→
-								</button>
+								<button class="btn white medium text">READ REVIEW →</button>
 							</a>
 						</div>
 					</div>
@@ -491,140 +260,82 @@
 		<section
 			id="latest-albums"
 			class="latest-albums">
-			<div
-				class="container section-pd">
+			<div class="container section-pd">
 				<h2>Latest Albums</h2>
 
-				<article
-					class="albums-grid">
+				<article class="albums-grid">
 					<a
 						href="/album-deatils.html"
 						class="albums-item">
-						<div
-							class="albums-item-image">
-							<img
-								src="./assets/images/albums/in-utero.webp" />
+						<div class="albums-item-image">
+							<img src="./assets/images/albums/in-utero.webp" />
 						</div>
-						<div
-							class="albums-item-body">
-							<div
-								class="albums-item-title">
-								<h4>
-									Nirvana
-								</h4>
+						<div class="albums-item-body">
+							<div class="albums-item-title">
+								<h4>Nirvana</h4>
 							</div>
-							<div
-								class="albums-item-heading">
-								<h5>
-									Grunge
-									·
-									1993
-								</h5>
+							<div class="albums-item-heading">
+								<h5>Grunge · 1993</h5>
 							</div>
 						</div>
 					</a>
 					<a
 						href="./album-deatils.html"
 						class="albums-item">
-						<div
-							class="albums-item-image">
-							<img
-								src="./assets/images/albums/cure.webp" />
+						<div class="albums-item-image">
+							<img src="./assets/images/albums/cure.webp" />
 						</div>
-						<div
-							class="albums-item-body">
-							<div
-								class="albums-item-title">
-								<h4>
-									Cure
-								</h4>
+						<div class="albums-item-body">
+							<div class="albums-item-title">
+								<h4>Cure</h4>
 							</div>
-							<div
-								class="albums-item-heading">
-								<h5>
-									Disintegration
-									(1989)
-								</h5>
+							<div class="albums-item-heading">
+								<h5>Disintegration (1989)</h5>
 							</div>
 						</div>
 					</a>
 					<a
 						href="./album-deatils.html"
 						class="albums-item">
-						<div
-							class="albums-item-image">
-							<img
-								src="./assets/images/albums/pixies.webp" />
+						<div class="albums-item-image">
+							<img src="./assets/images/albums/pixies.webp" />
 						</div>
-						<div
-							class="albums-item-body">
-							<div
-								class="albums-item-title">
-								<h4>
-									Pixies
-								</h4>
+						<div class="albums-item-body">
+							<div class="albums-item-title">
+								<h4>Pixies</h4>
 							</div>
-							<div
-								class="albums-item-heading">
-								<h5>
-									Doolittle
-									(1989)
-								</h5>
+							<div class="albums-item-heading">
+								<h5>Doolittle (1989)</h5>
 							</div>
 						</div>
 					</a>
 					<a
 						href="./album-deatils.html"
 						class="albums-item">
-						<div
-							class="albums-item-image">
-							<img
-								src="./assets/images/albums/radiohead_bends.webp" />
+						<div class="albums-item-image">
+							<img src="./assets/images/albums/radiohead_bends.webp" />
 						</div>
-						<div
-							class="albums-item-body">
-							<div
-								class="albums-item-title">
-								<h4>
-									RADIOHEAD
-								</h4>
+						<div class="albums-item-body">
+							<div class="albums-item-title">
+								<h4>RADIOHEAD</h4>
 							</div>
-							<div
-								class="albums-item-heading">
-								<h5>
-									THE
-									BENDS
-									·
-									1995
-								</h5>
+							<div class="albums-item-heading">
+								<h5>THE BENDS · 1995</h5>
 							</div>
 						</div>
 					</a>
 					<a
 						href="./album-deatils.html"
 						class="albums-item">
-						<div
-							class="albums-item-image">
-							<img
-								src="./assets/images/albums/sp_f1.webp" />
+						<div class="albums-item-image">
+							<img src="./assets/images/albums/sp_f1.webp" />
 						</div>
-						<div
-							class="albums-item-body">
-							<div
-								class="albums-item-title">
-								<h4>
-									SMASHING
-									PUMPKINS
-								</h4>
+						<div class="albums-item-body">
+							<div class="albums-item-title">
+								<h4>SMASHING PUMPKINS</h4>
 							</div>
-							<div
-								class="albums-item-heading">
-								<h5>
-									MELLON
-									COLLIE
-									·
-									1995
-								</h5>
+							<div class="albums-item-heading">
+								<h5>MELLON COLLIE · 1995</h5>
 							</div>
 						</div>
 					</a>
@@ -632,39 +343,21 @@
 			</div>
 		</section>
 
-		<section
-			class="contact-section">
-			<div
-				class="container section-pd">
-				<div
-					class="contact-image">
+		<section class="contact-section">
+			<div class="container section-pd">
+				<div class="contact-image">
 					<img
 						src="./assets/images/backgrounds/contact_image.png"
 						alt="Alternative music concert" />
 				</div>
 
-				<div
-					class="form-wrapper">
-					<div
-						class="contact-content">
-						<h2>
-							GET IN TOUCH
-						</h2>
-						<p
-							class="contact-subtitle">
-							Got
-							something to
-							say? We're
-							listening.
-						</p>
+				<div class="form-wrapper">
+					<div class="contact-content">
+						<h2>GET IN TOUCH</h2>
+						<p class="contact-subtitle">Got something to say? We're listening.</p>
 
-						<form
-							class="contact-form">
-							<label
-								for="name"
-								>YOUR
-								NAME</label
-							>
+						<form class="contact-form">
+							<label for="name">YOUR NAME</label>
 							<input
 								type="text"
 								id="name"
@@ -672,11 +365,7 @@
 								placeholder="Enter your name"
 								required />
 
-							<label
-								for="email"
-								>EMAIL
-								ADDRESS</label
-							>
+							<label for="email">EMAIL ADDRESS</label>
 							<input
 								type="email"
 								id="email"
@@ -684,10 +373,7 @@
 								placeholder="your@email.com"
 								required />
 
-							<label
-								for="subject"
-								>SUBJECT</label
-							>
+							<label for="subject">SUBJECT</label>
 							<input
 								type="text"
 								id="subject"
@@ -695,11 +381,7 @@
 								placeholder="What's this about?"
 								required />
 
-							<label
-								for="message"
-								>YOUR
-								MESSAGE</label
-							>
+							<label for="message">YOUR MESSAGE</label>
 							<textarea
 								id="message"
 								name="message"
@@ -707,17 +389,12 @@
 								placeholder="Write your message..."
 								required></textarea>
 
-							<div
-								class="button-wrapper">
+							<div class="button-wrapper">
 								<button
 									type="submit"
 									class="btn white large">
-									SEND
-									MESSAGE
-									→
-									<span
-										class="underline-effect">
-									</span>
+									SEND MESSAGE →
+									<span class="underline-effect"> </span>
 								</button>
 							</div>
 						</form>
@@ -730,40 +407,21 @@
 			<div class="container">
 				<h2>SIDE B</h2>
 
-				<div
-					class="footer-bottom">
-					<p>
-						INDEPENDENT
-						MUSIC MAGAZINE
-					</p>
+				<div class="footer-bottom">
+					<p>INDEPENDENT MUSIC MAGAZINE</p>
 
-					<nav
-						class="footer-links">
-						<a
-							href="./index.html"
-							>HOME</a
-						>
-						<a
-							href="./artists.html"
-							>ARTISTS</a
-						>
-						<a
-							href="./reviews.html"
-							>REVIEWS</a
-						>
-						<a
-							href="./contact.html"
-							>CONTACT</a
-						>
+					<nav class="footer-links">
+						<a href="./index.html">HOME</a>
+						<a href="#latest-albums">ALBUMS</a>
+						<a href="#latest-reviews">REVIEWS</a>
+						<a href="./contact.html">CONTACT</a>
 					</nav>
 
-					<p>
-						© 2026 SIDE B.
-						ALL RIGHTS
-						RESERVED.
-					</p>
+					<p>© 2026 SIDE B. ALL RIGHTS RESERVED.</p>
 				</div>
 			</div>
 		</footer>
+
+		<script src="./js/script.js"></script>
 	</body>
 </html>
